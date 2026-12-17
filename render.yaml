@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: animenebula-miniapp
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#11111b">
+  <title>AnimeNebula — поиск похожего аниме</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">✦</div>
+      <div><p class="eyebrow">YOUR ANIME UNIVERSE</p><h1>Anime<span>Nebula</span></h1></div>
+      <div class="top-pill">MINI APP</div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="intro-orb">✧</div>
+        <p class="eyebrow">ОТКРОЙ СЛЕДУЮЩУЮ ИСТОРИЮ</p>
+        <h2>Найди своё<br><span>следующее аниме</span></h2>
+        <p class="intro-copy">Выбери знакомый тайтл — мы построим вселенную похожих историй.</p>
+      </section>
+
+      <section class="search-panel">
+        <label for="search-input">Какое аниме тебе нравится?</label>
+        <div class="search-wrap"><span>⌕</span><input id="search-input" type="search" placeholder="Например, Naruto..." autocomplete="off"><button id="clear-search" aria-label="Очистить">×</button></div>
+        <div id="search-results" class="results-list"></div>
+      </section>
+
+      <section class="universe-section">
+        <div class="section-heading"><div><p class="eyebrow">ТВОЯ ПОДБОРКА</p><h3 id="universe-title">Аниме-вселенная</h3></div><span id="result-count" class="count-pill">0 тайтлов</span></div>
+        <div id="empty-state" class="empty-state"><div class="empty-star">✧</div><b>Вселенная пока пуста</b><p>Найди аниме выше, чтобы увидеть похожие тайтлы.</p></div>
+        <div id="loading" class="loading hidden"><span class="spinner"></span>Ищем похожие миры...</div>
+        <div id="similar-results" class="anime-grid"></div>
+      </section>
+    </main>
+    <footer><span>ANIME NEBULA</span><span>DISCOVER · EXPLORE · REPEAT</span></footer>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
